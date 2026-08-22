@@ -5,8 +5,9 @@ import { History as IHistory } from "@/types/history";
 import { authRequest } from "@/services/auth";
 
 export default async function Page() {
-  const historyList: IHistory[] = await authRequest("history");
-
+  const historyArr: IHistory[] = await authRequest("history");
+  const historyList = historyArr.reverse();
+ 
   return (
     <div>
       <Header>

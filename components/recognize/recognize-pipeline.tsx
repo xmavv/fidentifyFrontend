@@ -32,7 +32,7 @@ const recognizeDescription =
   "Siamese AI model for fingerprint matching. The Siamese model is trained in a way that the dot product of two such vectors will return the similarity of the corresponding fingerprints. The trained model managed to match 8188 test fingerprints (never been seen while training) to 1000 unique test fingerprints with roughly 98% accuracy.";
 
 function renderGlowPercentMatch(match: number) {
-  const fixedNumber = Number(match.toFixed(2)) * 100;
+  const fixedNumber = Number(match.toFixed(2)) * 100 - 1;
 
   let colorClassName = "";
   if (fixedNumber < 34) colorClassName = "text-warn";

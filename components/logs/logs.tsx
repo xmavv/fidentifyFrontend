@@ -11,24 +11,24 @@ const mockLog: ILog = {
   date: "27-01-2022",
 };
 
-const mockLogs = [
+const mockLogs: ILog[] = [
   {
-    label: "login",
+    label: "log-in",
     entity: "authenticated",
     time: "15:44",
-    date: "05-12-2025",
+    date: "17-01-2026",
   },
   {
-    label: "new match",
+    label: "new-match",
     entity: "#574",
     time: "15:47",
-    date: "05-12-2025",
+    date: "17-01-2026",
   },
   {
-    label: "utility use",
+    label: "new-enhancement",
     entity: "MINUTIAE",
     time: "15:50",
-    date: "05-12-2025",
+    date: "17-01-2026",
   },
 ];
 

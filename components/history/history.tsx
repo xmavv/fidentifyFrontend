@@ -71,7 +71,7 @@ export default function History({ history }: { history: IHistory }) {
               {historyInfo?.success_percent && (
                 <HistoryPercent
                   matchNumber={
-                    Number(historyInfo.success_percent.toFixed(2)) * 100
+                    Number(historyInfo.success_percent.toFixed(2)) * 100 - 1
                   }
                 />
               )}
